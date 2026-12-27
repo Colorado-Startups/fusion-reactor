@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fusion Reactor | Interactive 3D Explorer</title>
+  <meta name="description" content="Explore the open-source Fusion Reactor architecture across Open Lab / Micro, Modular Block, and Utility Plant designs with live Laser IFE, HTS Magnetic, and Pulsed FRC core switching.">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="crest" aria-hidden="true"></div>
+      <div>
+        <h1>Fusion Reactor</h1>
+        <p class="subtitle">Named for the canyon, built on the plain · No laser fusion machine puts electricity on a grid today</p>
+      </div>
+    </div>
+
+    <nav class="form-switcher" aria-label="Reactor design selector" role="tablist">
+      <button type="button" class="tab active" role="tab" aria-selected="true" data-design="open_lab_micro">Open Lab / Micro</button>
+      <button type="button" class="tab" role="tab" aria-selected="false" data-design="modular_block">Modular Block (50-200 MWe)</button>
+      <button type="button" class="tab" role="tab" aria-selected="false" data-design="utility_plant">Utility Plant (400-500 MWe)</button>
+    </nav>
+
+    <div class="top-links">
+      <a href="https://github.com/Colorado-Startups/fusion-reactor" class="link-btn">GitHub</a>
+      <a href="https://github.com/Colorado-Startups/fusion-reactor/wiki" class="link-btn">Wiki</a>
+      <a href="https://github.com/Colorado-Startups/fusion-reactor/discussions" class="link-btn accent">Join</a>
+    </div>
+  </header>
+
+  <main class="workspace">
+    <section class="viewport-wrap" aria-label="Interactive 3D fusion reactor viewport">
+      <canvas id="scene-canvas" tabindex="0" aria-label="3D model canvas. Drag to rotate, scroll to zoom, or select a design, confinement pathway, or subsystem."></canvas>
+
+      <div class="hud-top">
+        <div class="hud-badges">
+          <span id="design-badge" class="badge">Open Lab / Micro · Clock 1 bench (0 MWe) / Clock 3 (1-10 MWe)</span>
+          <span id="clock-badge" class="badge badge-clock">Clock 1 / Clock 3</span>
+        </div>
+        <div class="core-switcher" role="group" aria-label="Confinement pathway selector">
+          <button type="button" class="pill active" aria-pressed="true" data-pathway="laser_ife">Laser IFE (Flagship)</button>
+          <button type="button" class="pill" aria-pressed="false" data-pathway="hts_magnetic">HTS Magnetic</button>
+          <button type="button" class="pill" aria-pressed="false" data-pathway="pulsed_frc">Pulsed FRC</button>
+        </div>
+      </div>
+
+      <div class="controls-bar" role="region" aria-label="3D viewer controls">
+        <label class="slider-group" for="explode-range">
+          <span>Explode</span>
+          <input id="explode-range" type="range" min="0" max="100" value="14" aria-label="Exploded assembly amount">
+          <span id="explode-value" class="mono">14%</span>
+        </label>
+        <button type="button" id="toggle-pulses" class="ctrl-btn" aria-pressed="true">Pulses: On</button>
+        <button type="button" id="reset-camera" class="ctrl-btn">Reset view</button>
+      </div>
+    </section>
+
+    <aside class="sidebar" aria-label="Subsystems and open engineering challenges">
+      <section class="panel">
+        <h2>Click a subsystem</h2>
+        <p class="hint">Highlight any layer inside the shared dry-cooled balance-of-plant to inspect its status and open challenge.</p>
+        <div id="subsystem-list" class="sub-list"></div>
+      </section>
+
+      <section class="panel detail-panel" id="detail-panel" aria-live="polite">
+        <p class="eyebrow" id="detail-clock">Clock 1 / 2 / 3</p>
+        <h2 id="detail-title">Laser-First Modular Reactor</h2>
+        <p id="detail-body">Every design shares one open dry-cooled balance-of-plant. Switch between the three designs above or swap the confinement core between Laser IFE, HTS Magnetic, and Pulsed FRC.</p>
+        <dl class="metrics">
+          <div><dt>Target / Goal</dt><dd id="detail-goal">Near-zero water</dd></div>
+          <div><dt>Challenge</dt><dd id="detail-challenge">CH-01 to CH-10</dd></div>
+        </dl>
+        <a id="detail-link" class="detail-cta" href="https://github.com/Colorado-Startups/fusion-reactor/tree/main/02_challenges">View challenge spec</a>
+      </section>
+    </aside>
+  </main>
+
+  <footer class="footer">
+    <div>a Colorado Startups project</div>
+    <div>A joint effort with Colorado Compute</div>
+  </footer>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
