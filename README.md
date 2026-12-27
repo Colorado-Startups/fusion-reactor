@@ -1,2 +1,54 @@
-# fusion-reactor
-Open-source community Fusion Reactor blueprints, CAD, neutronics, and 3D explorer from Fusion Canyon.
+<img src="https://raw.githubusercontent.com/Colorado-Startups/brand/v5.13.0/dist/crests/fusion-canyon-512.png" alt="Fusion Canyon crest" width="76">
+
+# Fusion Reactor
+
+**An open-source community project from Fusion Canyon designing a clean, near-zero-water, inherently safe, modular fusion reactor across three designs: Open Lab / Micro, Modular Block, and Utility Plant.**
+
+Named for the canyon, built on the plain. No laser fusion machine or commercial fusion plant puts electricity on a grid today. This repository invites plasma physicists, laser engineers, neutronics modelers, mechanical CAD designers, 3D artists, and curious peers worldwide to design and iteratively build open-source fusion hardware together under `CC0 1.0`.
+
+```mermaid
+%%{init: {"theme":"base","themeVariables":{"primaryColor":"#FEF0E9","primaryTextColor":"#001970","primaryBorderColor":"#001970","lineColor":"#001970","textColor":"#001970"}}}%%
+flowchart TB
+  CORE["Laser-First Multi-Pathway Architecture (Shared CC0 1.0 Spec)<br/>Flagship: Laser IFE | Plug-Ins: Compact HTS Magnetic & Pulsed FRC<br/>FLiBe Blanket (TBR >= 1.15 goal) | Dry-Cooled sCO2 Brayton | NRC Part 30 Dossier"]
+  CORE --> D1["Open Lab / Micro<br/>Clock 1 buildable bench (0 MWe)<br/>Clock 3: 1 to 10 MWe horizon"]
+  CORE --> D2["Modular Block<br/>50 MWe factory core (NASEM floor)<br/>Stackable 2 to 4x to 200 MWe (N+1)"]
+  CORE --> D3["Utility Plant<br/>400 to 500 MWe brownfield drop-in<br/>Rawhide / Star Campus class"]
+```
+
+## Three clocks (honesty first)
+
+We keep what operates today strictly separate from what is piloting now and what lives on the 5 to 20 year horizon.
+
+| Clock | Status | Examples |
+| --- | --- | --- |
+| **Clock 1: Operating today (2026)** | Running or open to build now | CSU ALEPH (`0.85 PW`, `30 fs`), NIF/LLNL repeated ignition (`8.6 MJ` April 2025 record), W7-X (`43 s`), EAST (`1,066 s`), PPPL MUSE permanent-magnet stellarator (`<$60k` 2022 USD parts), `Paramak`, `OpenMC`, `build123d`, Blender, Three.js |
+| **Clock 2: Piloting or standing up (2026 to 2028)** | Under construction, commissioning, or early licensing | CSU + Marvel Fusion ATLAS (`$160M`, substantial completion targeted late 2026), Xcimer Phoenix KrF laser & Athena approval, PRPA + Xcimer Dec 2026 Rawhide `400 MW` evaluation MOU, CFS SPARC (`2027` target), Helion Polaris/Orion, NRC proposed `10 CFR Part 30` rulemaking |
+| **Clock 3: Horizon vision (2031 to 2046)** | Open physics and engineering challenges | Net-electric grid plants (`50` to `500 MWe`), dry-cooled $\text{sCO}_2$ + Direct Energy Conversion, `10 Hz` sub-dollar target factories, N+1 multi-chamber multiplexing (`>= 92%` availability goal), `1 to 10 MWe` advanced-fuel Micro Units |
+
+## Repository map
+
+| Folder | Role |
+| --- | --- |
+| [`00_project_system/`](00_project_system/) | Task protocol and live work ledger (`tasks.md`) |
+| `01_vision/` | Architecture, Three-Clock roadmap, global research atlas, and sci-fi inspirations (arriving in PR #2) |
+| `02_challenges/` | Ten open fusion physics and engineering challenges (`CH-01` to `CH-10`, arriving in PR #2) |
+| `03_hardware/` | Parametric `Paramak`, `build123d`, `OpenMC`, and `conda-forge` environment starters (arriving in PR #3) |
+| [`04_tools/`](04_tools/) | Standard-library voice lint and integrity/ink-floor gates |
+| `05_3d_vision/` | Headless Blender procedural scene scripts and provenance log (arriving in PR #3) |
+| `viewer/` & `wiki/` | Offline Three.js 3D Explorer (`#001970` + Alpenglow) and visual wiki (arriving in PR #4) |
+
+## Community & corridor anchor
+
+- **Corridor Anchor:** [fusioncanyon.co](https://fusioncanyon.co) (`Colorado-Startups/fusion-canyon`, Fort Collins, Loveland, Windsor, and Greeley).
+- **Sister Project:** [Colorado-Startups/photon-computer](https://github.com/Colorado-Startups/photon-computer) (Photon Mountain, about 50 miles south on I-25).
+- **Contribute:** Read [`CONTRIBUTING.md`](CONTRIBUTING.md), enable hooks with `git config core.hooksPath .githooks`, and sign commits with `git commit -s`.
+- **Security:** Report suspected leaks or vulnerabilities privately via [`SECURITY.md`](SECURITY.md).
+
+## Licensing
+
+Everything owned by Colorado Startups in this repository is dedicated to the public domain under **CC0 1.0** ([`LICENSE`](LICENSE)), and code is dual-licensed **CC0 1.0 OR 0BSD** ([`LICENSES/0BSD.txt`](LICENSES/0BSD.txt)). Third-party exceptions are documented in [`LICENSING.md`](LICENSING.md).
+
+---
+
+a Colorado Startups project
+A joint effort with Colorado Compute
