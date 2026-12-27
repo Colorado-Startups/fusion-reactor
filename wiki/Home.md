@@ -22,6 +22,8 @@ flowchart LR
 | [Grand Challenges](Grand-Challenges) | Ten open physics and engineering walls (`CH-01` to `CH-10`) |
 | [3D and CAD Pipeline](3D-and-CAD-Pipeline) | `Paramak`, `build123d`, `OpenMC`, `Blender`, vendored `Three.js`, provenance |
 | [How to Contribute](How-to-Contribute) | Project Board Cards vs Issues vs Discussions, DCO, CC0 1.0 |
+| [Project Board #66](https://github.com/orgs/Colorado-Startups/projects/66) | 12 session-sized feature and improvement mini-plans |
+| [Discussions](https://github.com/Colorado-Startups/fusion-reactor/discussions) | Welcome (`#5`), Architecture (`#6`), Research Watch (`#7`), 3D Showcase (`#8`) |
 | [Live 3D Explorer](https://colorado-startups.github.io/fusion-reactor/) | Interactive 3-design + 3-pathway browser explorer |
 
 ---

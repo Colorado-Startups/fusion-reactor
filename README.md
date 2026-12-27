@@ -25,6 +25,17 @@ We keep what operates today strictly separate from what is piloting now and what
 | **Clock 2: Piloting or standing up (2026 to 2028)** | Under construction, commissioning, or early licensing | CSU + Marvel Fusion ATLAS (`$160M`, substantial completion targeted late 2026), Xcimer Phoenix KrF laser & Athena approval, PRPA + Xcimer Dec 2026 Rawhide `400 MW` evaluation MOU, CFS SPARC (`2027` target), Helion Polaris/Orion, NRC proposed `10 CFR Part 30` rulemaking |
 | **Clock 3: Horizon vision (2031 to 2046)** | Open physics and engineering challenges | Net-electric grid plants (`50` to `500 MWe`), dry-cooled $\text{sCO}_2$ + Direct Energy Conversion, `10 Hz` sub-dollar target factories, N+1 multi-chamber multiplexing (`>= 92%` availability goal), `1 to 10 MWe` advanced-fuel Micro Units |
 
+## Live surfaces
+
+| Surface | Link | What lives there |
+| --- | --- | --- |
+| **Interactive 3D Explorer** | [colorado-startups.github.io/fusion-reactor](https://colorado-startups.github.io/fusion-reactor/) | Orbit, explode, switch 3 designs and 3 confinement cores in your browser |
+| **Project Board** | [Project #66 ("Fusion Reactor")](https://github.com/orgs/Colorado-Startups/projects/66) | Session-sized mini-plans for features and improvements (`Ideas`, `Next`, `Doing`, `Done`) |
+| **GitHub Discussions** | [Discussions](https://github.com/Colorado-Startups/fusion-reactor/discussions) | Welcome (`#5`), Architecture (`#6`), Research Watch (`#7`), 3D/CAD Showcase (`#8`) |
+| **GitHub Issues** | [Issues](https://github.com/Colorado-Startups/fusion-reactor/issues) | Bounded bugs, fact corrections, and quick fixes (`#9` to `#12`) |
+| **Wiki** | [Wiki](https://github.com/Colorado-Startups/fusion-reactor/wiki) | Visual onboarding, research atlas, and architecture guide (`wiki/`) |
+| **Corridor Anchor** | [fusioncanyon.co](https://fusioncanyon.co) | Northern Colorado's laser fusion corridor |
+
 ## Repository map
 
 | Folder | Role |
