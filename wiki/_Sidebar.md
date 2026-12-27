@@ -1,0 +1,8 @@
+- [Home](Home)
+- [Architecture and Designs](Architecture-and-Designs)
+- [Global Research Atlas](Global-Research-Atlas)
+- [Grand Challenges](Grand-Challenges)
+- [3D and CAD Pipeline](3D-and-CAD-Pipeline)
+- [How to Contribute](How-to-Contribute)
+- [3D Explorer](https://colorado-startups.github.io/fusion-reactor/)
+- [GitHub Repo](https://github.com/Colorado-Startups/fusion-reactor)

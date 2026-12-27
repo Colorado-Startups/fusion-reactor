@@ -35,7 +35,7 @@ We keep what operates today strictly separate from what is piloting now and what
 | [`03_hardware/`](03_hardware/environment.yml) | Parametric `Paramak`, `build123d`, `OpenMC`, and `conda-forge` environment starters |
 | [`04_tools/`](04_tools/) | Standard-library voice lint and integrity/ink-floor gates |
 | [`05_3d_vision/`](05_3d_vision/README.md) | Headless Blender procedural scene scripts and provenance log (`Meshy` deferred per ToS 2.6) |
-| `viewer/` & `wiki/` | Offline Three.js 3D Explorer (`#001970` + Alpenglow) and visual wiki (arriving in PR #4) |
+| [`viewer/`](viewer/index.html) & [`wiki/`](wiki/Home.md) | [Offline Three.js 3D Explorer](https://colorado-startups.github.io/fusion-reactor/) (`#001970` + Alpenglow) and visual wiki |
 
 ## Community & corridor anchor
 
