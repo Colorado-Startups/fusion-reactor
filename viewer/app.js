@@ -162,10 +162,16 @@ function clearGroup(group) {
   explodeNodes.length = 0;
   pulseMeshes.length = 0;
   subsystemMeshes.clear();
-  while (group.children.length > 0) {
-    const child = group.children.pop();
-    group.remove(child);
-  }
+  const materials = new Set();
+  group.traverse((obj) => {
+    if (obj.geometry) obj.geometry.dispose();
+    if (obj.material) {
+      const list = Array.isArray(obj.material) ? obj.material : [obj.material];
+      for (const m of list) materials.add(m);
+    }
+  });
+  for (const m of materials) m.dispose();
+  group.clear();
 }
 
 function makeMat(hex, opts = {}) {
@@ -398,7 +404,18 @@ for (const sub of SUBSYSTEMS) {
   btn.type = "button";
   btn.className = "sub-btn";
   btn.dataset.id = sub.id;
-  btn.innerHTML = `<span class="sub-label"><span class="dot" style="background:${sub.colorHex}"></span>${sub.name}</span><span class="tag">${sub.tag}</span>`;
+  const labelSpan = document.createElement("span");
+  labelSpan.className = "sub-label";
+  const dotSpan = document.createElement("span");
+  dotSpan.className = "dot";
+  dotSpan.style.background = sub.colorHex;
+  labelSpan.appendChild(dotSpan);
+  labelSpan.appendChild(document.createTextNode(sub.name));
+  const tagSpan = document.createElement("span");
+  tagSpan.className = "tag";
+  tagSpan.textContent = sub.tag;
+  btn.appendChild(labelSpan);
+  btn.appendChild(tagSpan);
   btn.addEventListener("click", () => selectSubsystem(sub.id));
   subList.appendChild(btn);
 }
@@ -471,7 +488,10 @@ canvas.addEventListener("pointermove", (e) => {
   targetAzim -= dx * 0.008;
   targetElev = Math.max(0.08, Math.min(1.25, targetElev + dy * 0.006));
 });
-canvas.addEventListener("pointerup", () => { dragging = false; });
+const endDrag = () => { dragging = false; };
+canvas.addEventListener("pointerup", endDrag);
+canvas.addEventListener("pointercancel", endDrag);
+canvas.addEventListener("lostpointercapture", endDrag);
 canvas.addEventListener("wheel", (e) => {
   e.preventDefault();
   targetRadius = Math.max(3.6, Math.min(22, targetRadius + e.deltaY * 0.008));
@@ -514,6 +534,12 @@ function animate() {
     for (const m of pulseMeshes) {
       if (m.material && m.material.emissiveIntensity !== undefined) {
         m.material.emissiveIntensity = 0.45 + wave * 0.7;
+      }
+    }
+  } else {
+    for (const m of pulseMeshes) {
+      if (m.material && m.material.emissiveIntensity !== undefined) {
+        m.material.emissiveIntensity = m.userData.subsystemId === "core" ? 0.95 : 0.55;
       }
     }
   }
