@@ -1,0 +1,9 @@
+title: "[Showcase] "
+body:
+  - type: textarea
+    id: work
+    attributes:
+      label: What You Built (3D, CAD, OpenMC, or Lab Bench)
+      description: Share screenshots, links, tools used (Paramak, build123d, FreeCAD, OpenMC, FESTIM, Blender, Three.js), and CC0 compatibility.
+    validations:
+      required: true
