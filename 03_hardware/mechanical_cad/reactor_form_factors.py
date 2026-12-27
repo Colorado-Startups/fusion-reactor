@@ -104,8 +104,8 @@ def build_cad(out_dir: Path) -> list[str]:
                 dy = d.depth_m / 2.0 - 1.5
                 for sx in (-1.0, 1.0):
                     for sy in (-1.0, 1.0):
-                        with bd.Locations((sx * dx, sy * dy, d.height_m / 2.0 + 0.3)):
-                            bd.Cylinder(radius=0.35, height=0.6)
+                        with bd.Locations((sx * dx, sy * dy, d.height_m / 2.0 + 0.29)):
+                            bd.Cylinder(radius=0.35, height=0.60)
         step_path = out_dir / f"{d.name}.step"
         stl_path = out_dir / f"{d.name}.stl"
         bd.export_step(shell.part, str(step_path))

@@ -1,0 +1,23 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# CAD, neutronics, and 3D build outputs
+build/
+*.step
+*.stp
+*.stl
+*.glb
+*.h5
+*.h5m
+geometry.xml
+materials.xml
+settings.xml
+tallies.xml
+plots.xml
+
+# OS / editor artifacts
+.DS_Store
+*.swp

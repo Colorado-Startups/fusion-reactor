@@ -35,6 +35,10 @@ class NeutronicsParams:
         errs: list[str] = []
         if not (13.5 <= self.source_energy_mev <= 14.8):
             errs.append(f"source_energy_mev outside D-T range (13.5..14.8): {self.source_energy_mev}")
+        if self.cavity_radius_cm <= 0.0 or self.first_wall_cm <= 0.0 or self.shield_cm <= 0.0:
+            errs.append("cavity_radius_cm, first_wall_cm, and shield_cm must be > 0")
+        if self.flibe_density_g_cm3 <= 0.0:
+            errs.append("flibe_density_g_cm3 must be > 0")
         if self.flibe_blanket_cm < 50.0:
             errs.append(f"flibe_blanket_cm {self.flibe_blanket_cm} < 50 cm minimum breeding zone")
         inboard_cm = self.first_wall_cm + self.flibe_blanket_cm + self.shield_cm
@@ -63,10 +67,10 @@ def run_openmc(params: NeutronicsParams) -> dict[str, float]:
 
     shield_mat = openmc.Material(name="RAFMShield")
     shield_mat.set_density("g/cm3", 7.8)
-    shield_mat.add_element("Fe", 0.89)
-    shield_mat.add_element("Cr", 0.09)
-    shield_mat.add_element("W", 0.011)
-    shield_mat.add_element("C", 0.009)
+    shield_mat.add_element("Fe", 0.89, percent_type="wo")
+    shield_mat.add_element("Cr", 0.09, percent_type="wo")
+    shield_mat.add_element("W", 0.011, percent_type="wo")
+    shield_mat.add_element("C", 0.009, percent_type="wo")
 
     r1 = openmc.Sphere(r=params.cavity_radius_cm)
     r2 = openmc.Sphere(r=params.cavity_radius_cm + params.first_wall_cm)
@@ -95,13 +99,20 @@ def run_openmc(params: NeutronicsParams) -> dict[str, float]:
 
     tbr_tally = openmc.Tally(name="TBR")
     tbr_tally.filters = [openmc.CellFilter(c_blanket)]
-    tbr_tally.scores = ["(n,Xt)"]
+    tbr_tally.scores = ["(n,Xt)", "heating"]
     model.tallies = openmc.Tallies([tbr_tally])
 
     sp_path = model.run()
     with openmc.StatePoint(sp_path) as sp:
-        mean_tbr = float(sp.get_tally(name="TBR").mean.ravel()[0])
-    return {"tbr_mean": mean_tbr, "particles": float(params.particles), "batches": float(params.batches)}
+        vals = sp.get_tally(name="TBR").mean.ravel()
+        mean_tbr = float(vals[0])
+        mean_heating_ev = float(vals[1]) if len(vals) > 1 else 0.0
+    return {
+        "tbr_mean": mean_tbr,
+        "heating_ev_per_src": mean_heating_ev,
+        "particles": float(params.particles),
+        "batches": float(params.batches),
+    }
 
 
 def main() -> int:
