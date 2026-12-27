@@ -117,8 +117,10 @@ def export_cores(out_dir: Path) -> list[str]:
                 bd.Cylinder(radius=spec.cavity_radius_m, height=spec.length_m + 0.02, mode=bd.Mode.SUBTRACT)
         step_path = out_dir / f"{spec.pathway}.step"
         stl_path = out_dir / f"{spec.pathway}.stl"
-        bd.export_step(core.part, str(step_path))
-        bd.export_stl(core.part, str(stl_path))
+        # Convert internal meters to standard CAD millimeters for both STEP and STL exports.
+        part_mm = core.part.scale(1000.0)
+        bd.export_step(part_mm, str(step_path))
+        bd.export_stl(part_mm, str(stl_path))
         exported.extend([str(step_path), str(stl_path)])
     return exported
 

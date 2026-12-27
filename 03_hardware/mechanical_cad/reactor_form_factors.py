@@ -108,8 +108,10 @@ def build_cad(out_dir: Path) -> list[str]:
                             bd.Cylinder(radius=0.35, height=0.60)
         step_path = out_dir / f"{d.name}.step"
         stl_path = out_dir / f"{d.name}.stl"
-        bd.export_step(shell.part, str(step_path))
-        bd.export_stl(shell.part, str(stl_path))
+        # Convert internal meters to standard CAD millimeters for both STEP and STL exports.
+        part_mm = shell.part.scale(1000.0)
+        bd.export_step(part_mm, str(step_path))
+        bd.export_stl(part_mm, str(stl_path))
         exported.extend([str(step_path), str(stl_path)])
     return exported
 
