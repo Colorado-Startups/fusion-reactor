@@ -1,22 +1,44 @@
 # Tasks
 
-*Canonical work ledger for Fusion Reactor. Features and improvements will live as mini-plan cards on the public Fusion Reactor Org Project Board (`Ideas`, `Next`, `Doing`, `Done`). Bounded bugs, errors, and quick fixes live in [GitHub Issues](https://github.com/Colorado-Startups/fusion-reactor/issues) (off-board). Lifecycle: [`task_protocol.md`](task_protocol.md).*
+*Canonical work ledger for Fusion Reactor. Features and improvements live as mini-plan cards on [Project Board #66 ("Fusion Reactor")](https://github.com/orgs/Colorado-Startups/projects/66) (`Ideas`, `Next`, `Doing`, `Done`). Bounded bugs, errors, and quick fixes live in [GitHub Issues](https://github.com/Colorado-Startups/fusion-reactor/issues) (off-board). Lifecycle: [`task_protocol.md`](task_protocol.md).*
 
 ```mermaid
 %%{init: {"theme":"base","themeVariables":{"primaryColor":"#FEF0E9","primaryTextColor":"#001970","primaryBorderColor":"#001970","lineColor":"#001970","textColor":"#001970"}}}%%
 flowchart LR
-  W1["Wave 1: PR #1<br/>Foundation & CI"] --> W2["Wave 2: PR #2<br/>Vision & CH-01..10"]
-  W2 --> W3["Wave 3: PR #3<br/>CAD / OpenMC / Blender"]
-  W3 --> W4["Wave 4: PR #4<br/>3D Explorer & Wiki"]
-  W4 --> W5["Wave 5: Board, Discussions,<br/>Issues & Cross-Link PR"]
+  BOARD["Project Board #66<br/>12 mini-plan cards"] --> PR["Branch + Signed Commit<br/>CI + Pinned-SHA Review"]
+  ISSUES["GitHub Issues (Off-Board)<br/>#9-#12 bounded quick fixes"] --> PR
+  PR --> DONE["Merged to main<br/>Pages + Wiki mirror"]
 ```
 
-## Wave plan
+## Active queue ([Project Board #66](https://github.com/orgs/Colorado-Startups/projects/66))
 
-| Wave | Scope | Status |
+- **1 Done (`P0`):** Foundation, Governance, CC0 1.0 Licensing, Bastion CI & 3D Explorer Launch
+- **4 Next (`P1`):** Laser IFE Core v0.2 Paramak & FLiBe Chamber (`CH-01`/`CH-03`), Three-Design Dry-Cooled CAD Pack (`CH-04`), OpenMC FLiBe `TBR >= 1.15` Neutronics Benchmark (`CH-03`/`CH-10`), Clock 1 MUSE-Class Open Lab Testbed BOM & CAD (`CH-09`)
+- **2 Next (`P2`):** Modular Block N+1 Shared-Driver Multiplexing Spec (`CH-07`), Open NRC Proposed `10 CFR Part 30` Safety Dossier Template (`CH-08`)
+- **5 Ideas (`P2`/`P3`):** Sub-Dollar `10 Hz` Target Injection Spec (`CH-02`), Low-Activation RAFM/SiC First-Wall Study (`CH-05`), Plug-In HTS/MgB2 Magnet & Cryo Module (`CH-06`), Hero 3D Concept Pack (open Blender/CAD; Meshy deferred per ToS 2.6), Reusable Regional Open-Hardware Template
+
+## Open bounded issues (off-board)
+
+| Issue | Scope | Labels |
 | --- | --- | --- |
-| **Wave 1 (PR #1)** | Foundation, `CC0 1.0` / `0BSD` licensing, `fc-*` hooks, integrity gate, Bastion CI, ruleset `#30639608` | Done (`6cb2c42`) |
-| **Wave 2 (PR #2)** | `01_vision/` (laser-first multi-pathway architecture, 3 designs, Three Clocks, dated global research atlas, sci-fi archive) and `02_challenges/CH-01..CH-10` | Done (`eb834be`) |
-| **Wave 3 (PR #3)** | `03_hardware/` (`Paramak`, `build123d`, `OpenMC`, `conda-forge` `environment.yml`) and `05_3d_vision/` Blender starter + `cloud-test.json` wiring | Done (`d1ef137`) |
-| **Wave 4 (PR #4)** | Vendored Three.js `0.170.0` interactive 3D explorer (`viewer/`), 7 visual pages (`wiki/`), `pages.yml`, `wiki.yml`, live browser verification | In progress |
-| **Wave 5 (PR #5 + cross-link)** | Public Org Project Board (12 cards), 4 Discussions, 4 off-board bounded Issues, live link updates, and `Colorado-Startups/fusion-canyon` cross-link PR | Pending |
+| [#9](https://github.com/Colorado-Startups/fusion-reactor/issues/9) | Cloud CI smoke test for `build123d` STEP/STL export | `tooling`, `mechanical-cad`, `good first issue`, `P2` |
+| [#10](https://github.com/Colorado-Startups/fusion-reactor/issues/10) | Cloud `conda-forge` CI smoke test for `OpenMC` + `Paramak` FLiBe TBR benchmark | `tooling`, `simulation`, `good first issue`, `P2` |
+| [#11](https://github.com/Colorado-Startups/fusion-reactor/issues/11) | Re-verify 2027 status of CSU ATLAS completion and PRPA/Xcimer Rawhide evaluation MOU | `fact-correction`, `good first issue`, `P2` |
+| [#12](https://github.com/Colorado-Startups/fusion-reactor/issues/12) | Automated WCAG 2.2 AA and zero-console-error check in `pages.yml` | `viewer`, `accessibility`, `tooling`, `P2` |
+
+## Seeded GitHub Discussions
+
+- [#5 Announcements](https://github.com/Colorado-Startups/fusion-reactor/discussions/5): Welcome to Fusion Reactor
+- [#6 Ideas](https://github.com/Colorado-Startups/fusion-reactor/discussions/6): Laser-First Multi-Pathway Architecture & 3 Modular Designs
+- [#7 Q&A](https://github.com/Colorado-Startups/fusion-reactor/discussions/7): Global Research Watch (`2026-12-27`)
+- [#8 Show and tell](https://github.com/Colorado-Startups/fusion-reactor/discussions/8): 3D Vision, CAD, OpenMC Neutronics & Open Lab Builds
+
+## Done ledger
+
+| Date | Milestone | Outcome |
+| --- | --- | --- |
+| `2026-12-27` | Repository, CI & Ruleset (`PR #1`, `6cb2c42`) | Public `Colorado-Startups/fusion-reactor` initialized; Bastion CI + ruleset `#30639608` (`ci / ci-ok`, `voice-check`, `secret scan`, `DCO`) active |
+| `2026-12-27` | Vision & 10 Challenges (`PR #2`, `eb834be`) | Shipped `01_vision/` (laser-first multi-pathway, 3 designs, Three Clocks, dated global research atlas, sci-fi archive) and `02_challenges/CH-01..CH-10` |
+| `2026-12-27` | Hardware & 3D Starters (`PR #3`, `d1ef137`) | Shipped `environment.yml` (`conda-forge`), `Paramak`, `build123d` (mm-scaled), `OpenMC` (RAFM `wo%`), Blender starters, `provenance.json`, `.gitignore`, and `cloud-test.json` wiring |
+| `2026-12-27` | 3D Explorer & Wiki (`PR #4`, `2f17164`) | Shipped vendored MIT Three.js `0.170.0` explorer (`https://colorado-startups.github.io/fusion-reactor/`, browser-verified HTTP 200 & 0 console errors) and 7 visual pages in `wiki/` |
+| `2026-12-27` | Board #66, Discussions & Issues | Published public Project Board #66 (12 cards), Discussions `#5`-`#8`, and bounded Issues `#9`-`#12` |
