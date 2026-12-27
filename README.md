@@ -30,8 +30,8 @@ We keep what operates today strictly separate from what is piloting now and what
 | Folder | Role |
 | --- | --- |
 | [`00_project_system/`](00_project_system/) | Task protocol and live work ledger (`tasks.md`) |
-| `01_vision/` | Architecture, Three-Clock roadmap, global research atlas, and sci-fi inspirations (arriving in PR #2) |
-| `02_challenges/` | Ten open fusion physics and engineering challenges (`CH-01` to `CH-10`, arriving in PR #2) |
+| [`01_vision/`](01_vision/) | [Architecture](01_vision/architecture.md), [Three-Clock roadmap](01_vision/three_clock_roadmap.md), [global research atlas](01_vision/research_atlas.md), and [sci-fi inspirations](01_vision/scifi_inspirations.md) |
+| [`02_challenges/`](02_challenges/README.md) | Ten open fusion physics and engineering challenges (`CH-01` to `CH-10`) |
 | `03_hardware/` | Parametric `Paramak`, `build123d`, `OpenMC`, and `conda-forge` environment starters (arriving in PR #3) |
 | [`04_tools/`](04_tools/) | Standard-library voice lint and integrity/ink-floor gates |
 | `05_3d_vision/` | Headless Blender procedural scene scripts and provenance log (arriving in PR #3) |

@@ -1,0 +1,54 @@
+# Global Research Atlas
+
+Curated, dated tracker of real breakthroughs informing our open-source Fusion Reactor architecture (compiled and checked `2026-12-27`). Flag stale entries with a [Fact Correction Issue](https://github.com/Colorado-Startups/fusion-reactor/issues/new?template=2-fact-correction.yml).
+
+## Fusion Canyon and Colorado
+
+| Institution / Company | Verified Focus (checked `2026-12-27`) | Clock | How It Feeds Fusion Reactor | Primary Source |
+| --- | --- | --- | --- | --- |
+| **CSU ALEPH (Fort Collins)** | `0.85 PW`, `800 nm`, `30 fs` Ti:sapphire laser (`26 J`, up to `3.3 Hz` burst mode, `6.5e21 W/cm2` peak) open via LaserNetUS; also co-leads `$16M` DOE **RISE** IFE hub with SLAC | Clock 1 | Flagship corridor laser testbed for optics, diagnostics, and proton-focusing checks (`CH-01`, `CH-09`) | [LaserNetUS ABL](https://lasernetus.org/facilities/abl), [DOE RISE](https://www.energy.gov/articles/doe-announces-42-million-inertial-fusion-energy-hubs) |
+| **CSU + Marvel Fusion ATLAS (Fort Collins)** | `$160M` public-private laser facility (per May/Nov 2026 releases; originally `$150M` in 2024); topped out April/May 2026; three multi-petawatt lasers up to `~7 PW` at `10 Hz`; `"substantial completion"` targeted late 2026; two DOE INFUSE awards including Nov 2026 beam dumps; June 2026 Colorado + Marvel + Siemens Energy LOI | Clock 2 (standing up) | High-rep `10 Hz` DPSSL validation and beam-dump engineering (`CH-01`, `CH-02`). Company targets `500 MWe` commercial plants (mid-2030s goal) | [CSU Source](https://source.colostate.edu/csu-tops-out-one-of-worlds-most-advanced-laser-research-facilities-on-track-for-2026-completion/), [Marvel Fusion](https://www.marvelfusion.com/newsroom/marvel-fusion-wins-second-us-department-of-energy-infuse-award) |
+| **Xcimer Energy (Denver, ~50 mi south)** | Started operations on **Phoenix** KrF excimer laser + `38 m` SBS gas-optic pulse compressor in a `74,000 sq ft` Denver facility (June 2026); DOE approved **Athena** preconceptual design (`400 MWe`, `<= 1 Hz`, molten-salt liquid wall) in June 2026; roadmap targets **Anvil** (`2028`) and **Vulcan** (`2031`) | Clock 2 | Reference Pathway A low-rep, high-yield KrF driver and liquid-wall chamber (`CH-01`, `CH-03`) | [Xcimer Phoenix](https://xcimer.energy/news/xcimer-energy-announces-the-start-of-operations-for-phoenix-a-prototype-system-for-industrial-scale-laser-fusion-architecture/) |
+| **PRPA + Xcimer Rawhide MOU (north of Fort Collins)** | Mid-December 2026 **evaluation MOU** to study a `400 MW` Athena-class laser fusion plant at Rawhide Energy Station, where `280 MW` net coal Unit 1 retires by `2030` (serving Fort Collins, Loveland, Longmont, Estes Park) | Clock 2 (study MOU) | Anchor brownfield case study for **Utility Plant (`400 to 500 MWe`)** (study only, not construction or PPA) | [Colorado Sun](https://coloradosun.com), [PRPA Rawhide](https://prpa.org/news-releases/platte-river-to-retire-rawhide-unit-1-by-2030/) |
+| **NLR (formerly NREL), Golden** | Renamed National Laboratory of the Rockies by DOE in December 2025; energy-systems integration, storage, power electronics, and grid reliability | Clock 1 | Grid integration, dry-cooling thermal optimization, and Star Campus pairing (`CH-04`) | [energy.gov](https://www.energy.gov), [nlr.gov](https://www.nlr.gov) |
+| **Colorado retiring coal switchyards** | Existing high-voltage interconnects: **Rawhide Unit 1** (`280 MW`, retiring by `2030`), **Comanche 2** (`335 MW`, PUC extended to `2027`), **Craig 1** (`446 MW`, DOE `202(c)` emergency reliability order), **Comanche 3** (`760 MW`) | Clock 1/2 (assets) | Bypass multi-year transmission queues for future `Utility Plant` brownfield deployments | [Utility Dive](https://www.utilitydive.com), [PRPA](https://prpa.org) |
+
+## Global labs and universities
+
+| Institution | Verified Milestone (checked `2026-12-27`) | Clock | Design Takeaway | Primary Source |
+| --- | --- | --- | --- | --- |
+| **NIF / LLNL (USA)** | Record `8.6 MJ` fusion yield from `2.08 MJ` laser energy (`Q = 4.13`, `456 TW` peak) on April 7, 2025 using gradient-doped diamond capsules; over 12 repeated ignitions by mid-2026. Historical **LIFE** & **HYLIFE-II** studies model multi-chamber shared-driver multiplexing (`>= 92%` availability goal) | Clock 1 (physics) / Clock 3 (IFE plant) | Proves target-gain physics and informs `Modular Block` shared-driver multiplexing (`CH-02`, `CH-07`) | [LLNL](https://www.llnl.gov) |
+| **ITER (France)** | Revised Level-3 Research Plan baseline; vacuum vessel sectors and final Central Solenoid modules completed/delivered; focused on burning-plasma engineering and nuclear quality | Clock 2 | Large-scale cryogenic, tritium, and remote-maintenance benchmarks (`CH-03`, `CH-07`) | [iter.org](https://www.iter.org) |
+| **UKAEA STEP (UK)** | West Burton former coal cooling towers demolished; Phase 2 detailed design (`2025` to `2032`) targeting early-to-mid 2040s net electricity | Clock 2/3 | Brownfield coal-to-fusion siting playbook for `Utility Plant` | [stepfusion.com](https://www.stepfusion.com) |
+| **Max Planck IPP Wendelstein 7-X (Germany)** | World record for fusion triple product in long-duration plasma discharges (`43 s` high-density plasma with continuous pellet fueling, May 22, 2025) | Clock 1 | Validates steady-state, disruption-free optimized stellarators for Pathway B (`CH-06`) | [EUROfusion](https://www.euro-fusion.org), [PPPL](https://www.pppl.gov) |
+| **MIT PSFC (USA)** | Open-access **MANTA** negative-triangularity tokamak pilot study (`450 MWth`, `~90 MWe` net, `Q ~ 11.5`, FLiBe blanket `TBR = 1.15`, `2.8 MW/m2` peak divertor heat flux, REBCO magnets) | Clock 1 (design study) | Open reference blueprint for Pathway B blanket & divertor sizing (`CH-03`, `CH-06`) | [MIT News](https://news.mit.edu) |
+| **Princeton PPPL (USA)** | **MUSE** tabletop stellarator built from off-the-shelf permanent magnets and 3D-printed housings (`<$60k` 2022 USD component cost excluding labor/PSU); delivered XICS X-ray spectrometer to **JT-60SA**; co-developed **Direct Fusion Drive** (`1 to 10 MW` $D\text{-}^3\text{He}$ concept) | Clock 1 (MUSE) / Clock 3 (DFD) | Blueprint for **Design 1 (`Open Lab / Micro`)** buildable university hardware (`CH-09`) | [PPPL MUSE](https://www.pppl.gov) |
+| **CERN + Fusion for Energy (Switzerland/EU)** | Formal framework collaboration on HTS magnets, `20 K` $\text{MgB}_2$ superconducting links, quench protection, quality assurance, and cryogenics | Clock 1/2 | Transferable `20 K` superconductor and quench standards for Pathway B (`CH-06`) | [home.cern](https://home.cern) |
+| **EAST (China), WEST (France), JT-60SA (Japan/EU)** | EAST sustained `1,066 s` H-mode plasma (Jan 2025); WEST exceeded `20 min` tungsten-wall pulse (early 2025); JT-60SA completed coil/wall upgrades with restart commissioning in 2026 | Clock 1 | Long-pulse plasma control and tungsten first-wall durability (`CH-05`) | [CAS](https://www.cas.cn) |
+| **CTU GOLEM (Czechia)** | Long-running remote-access educational tokamak operated over the internet | Clock 1 | Model for remote open-source community experimentation (`CH-09`) | [CTU Prague](https://golem.fjfi.cvut.cz) |
+| **U.S. NRC & NASEM** | NASEM recommends `>= 50 MWe` net pilot floor. NRC published proposed rule *"Regulatory Framework for Fusion Machines"* (`10 CFR Part 30` / `30.32(k)`) on Feb 26, 2026 per ADVANCE Act 2024 Section 205 | Clock 2 (rulemaking) | Grounds `Modular Block` (`50 MWe`) sizing and `CH-08` inherent-safety dossier | [Federal Register](https://www.federalregister.gov), [NASEM](https://www.nationalacademies.org) |
+
+## Commercial pioneers (attributed company claims)
+
+| Company | Pathway & Status (checked `2026-12-27`) | Target Output | Primary Source |
+| --- | --- | --- | --- |
+| **Commonwealth Fusion Systems (CFS)** | Compact HTS tokamak; **SPARC** ~80% built (`8 K` cryo tested, `$4B` raised, `2027` plasma target); **ARC** Virginia site permitted, PJM interconnect filed April 2026, `200 MW` Google PPA | `400 MWe` (ARC) | [cfs.energy](https://cfs.energy) |
+| **Helion Energy** | Pulsed FRC with direct magnetic recovery; **Polaris** reached `150M C` with D-T; **Orion** (Malaga, WA) secured state rad/air licenses mid-2026, targeting `2028` delivery | `50 MWe` (Orion) | [helionenergy.com](https://www.helionenergy.com) |
+| **Type One Energy** | HTS stellarator; **Infinity Two** design review complete, Tennessee byproduct-material license issued Aug 2026, `$200M` Series B (`$400M` total) | `350` to `400 MWe` | [typeoneenergy.com](https://typeoneenergy.com) |
+| **Focused Energy** | Direct-drive / fast-ignition laser IFE; `$240M` Series A (RWE, SPRIND, EIC); proton-focusing tests at CSU ALEPH; Biblis industrial site partnership | Utility-scale (mid-2030s goal) | [focused-energy.co](https://www.focused-energy.co) |
+| **TAE Technologies** | Neutral-beam-only FRC formation demonstrated on **Norm**; **TAE Beam UK** with UKAEA; long-term $p\text{-}^{11}\text{B}$ goal | Modular commercial | [tae.com](https://tae.com) |
+| **Proxima Fusion** | Max Planck IPP spin-out; peer-reviewed **Stellaris** quasi-isodynamic HTS stellarator power plant study; Gundremmingen site partnership | Utility-scale (2030s goal) | [proximafusion.com](https://www.proximafusion.com) |
+| **Zap Energy** | Sheared-flow-stabilized Z-pinch; **Century** repetitive liquid-metal wall platform | `50 MWe` modules | [zapenergy.com](https://www.zapenergy.com) |
+| **Realta Fusion (WHAM)** | Compact linear tandem mirror ("CoSMo"); industrial process heat and power | `50 MWe` / process heat | [fusionenergybase.com](https://www.fusionenergybase.com) |
+| **Avalanche Energy** | Magneto-electrostatic Orbitron (`300 kV` vacuum test); `5` to `15 kW` stackable cells & FusionWERX neutron source | Micro / modular (`1` to `10 MWe` horizon) | [avalanchefusion.com](https://www.avalanchefusion.com) |
+
+## Open-source design and simulation stack (Clock 1, `$0`)
+
+| Tool | Role | Install / License Note |
+| --- | --- | --- |
+| **`Paramak` & `BLUEMIRA`** | Parametric 3D fusion CAD & tokamak systems design | `conda-forge` (`03_hardware/environment.yml`) |
+| **`build123d` & `FreeCAD`** | Programmatic STEP/STL mechanical CAD for modular enclosures | `pip` (`build123d`) or `conda-forge` |
+| **`DAGMC` + `OpenMC` + `FESTIM`** | CAD-to-neutronics (`TBR`, nuclear heating) & tritium permeation | `conda-forge` (`03_hardware/environment.yml`) |
+| **`WarpX`, `Smilei`, `EPOCH`, `FLASH`** | Laser-plasma kinetic PIC & radiation-hydrodynamics | Open HPC codes (cloud / university clusters) |
+| **`DESC` & `PlasmaPy`** | Stellarator equilibrium optimization & plasma diagnostics | Open Python packages |
+| **`Blender` & vendored `Three.js`** | Procedural GLB renders & offline browser 3D explorer | `CC0 1.0` outputs; vendored MIT Three.js `0.170.0` (PR #4) |
