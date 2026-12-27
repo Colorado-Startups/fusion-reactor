@@ -3,11 +3,15 @@
   "version": 1,
   "scripts": {
     "selftests": {
-      "$comment": "All six deterministic gate self-tests (Wave 1 baseline).",
+      "$comment": "All six deterministic gate self-tests plus hardware dry-runs.",
       "before": [
         ["python3", "04_tools/voice_lint.py", "--self-test"],
         ["python3", "04_tools/check_repo_integrity.py", "--self-test"],
         ["python3", "04_tools/check_repo_integrity.py"],
+        ["python3", "03_hardware/reactor_core/fusion_core_paramak.py", "--dry-run"],
+        ["python3", "03_hardware/mechanical_cad/reactor_form_factors.py", "--dry-run"],
+        ["python3", "03_hardware/simulation/openmc_neutronics_starter.py", "--dry-run"],
+        ["python3", "05_3d_vision/blender/generate_reactor_scenes.py", "--dry-run"],
         ["bash", ".claude/hooks/fc-check-voice.sh", "--self-test"],
         ["bash", ".claude/hooks/fc-guard-bypass.sh", "--self-test"]
       ],
@@ -16,6 +20,22 @@
     "integrity": {
       "$comment": "Check required files, footer lines, Mermaid blocks, challenge headers, provenance schema, and #001970 navy ink floor.",
       "run": ["python3", "04_tools/check_repo_integrity.py"]
+    },
+    "dryrun-hardware": {
+      "$comment": "Compile and validate parameters across all core, CAD, OpenMC, and Blender starter scripts.",
+      "before": [
+        ["python3", "-m", "py_compile", "03_hardware/reactor_core/fusion_core_paramak.py", "03_hardware/mechanical_cad/reactor_form_factors.py", "03_hardware/simulation/openmc_neutronics_starter.py", "05_3d_vision/blender/generate_reactor_scenes.py"],
+        ["python3", "03_hardware/reactor_core/fusion_core_paramak.py", "--dry-run"],
+        ["python3", "03_hardware/simulation/openmc_neutronics_starter.py", "--dry-run"],
+        ["python3", "05_3d_vision/blender/generate_reactor_scenes.py", "--dry-run"]
+      ],
+      "run": ["python3", "03_hardware/mechanical_cad/reactor_form_factors.py", "--dry-run"]
+    },
+    "build-cad": {
+      "$comment": "Cloud build123d STEP + STL build (pinned Python 3.11 version; OpenMC/Paramak use conda-forge environment.yml).",
+      "before": [["pip", "install", "--quiet", "build123d==0.14.0"]],
+      "run": ["python3", "03_hardware/mechanical_cad/reactor_form_factors.py", "--out", "build/cad"],
+      "artifacts": ["build/cad/*"]
     }
   }
 }

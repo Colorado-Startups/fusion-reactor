@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "assets": [
+    {
+      "asset": "05_3d_vision/blender/generate_reactor_scenes.py",
+      "tool": "Blender 4.x Python (procedural)",
+      "license": "CC0-1.0 OR 0BSD",
+      "ai_generated": false,
+      "source_notes": "Original procedural geometry script for Open Lab / Micro, Modular Block, and Utility Plant using the #001970 navy floor and Fusion Canyon Alpenglow palette."
+    },
+    {
+      "asset": "03_hardware/reactor_core/fusion_core_paramak.py",
+      "tool": "Paramak / build123d (parametric CAD-as-code)",
+      "license": "CC0-1.0 OR 0BSD",
+      "ai_generated": false,
+      "source_notes": "Original parametric core envelopes for Laser IFE flagship, Compact HTS Magnetic, and Pulsed FRC pathways."
+    },
+    {
+      "asset": "03_hardware/mechanical_cad/reactor_form_factors.py",
+      "tool": "build123d (parametric CAD-as-code)",
+      "license": "CC0-1.0 OR 0BSD",
+      "ai_generated": false,
+      "source_notes": "Original parametric enclosures and dry-cooled sCO2 bay layouts for Open Lab / Micro, Modular Block 50 MWe, and Utility Plant 400-500 MWe."
+    },
+    {
+      "asset": "03_hardware/simulation/openmc_neutronics_starter.py",
+      "tool": "OpenMC (Monte Carlo neutronics)",
+      "license": "CC0-1.0 OR 0BSD",
+      "ai_generated": false,
+      "source_notes": "Original 1D spherical FLiBe breeding blanket and RAFM/tungsten shield TBR starter model."
+    }
+  ]
+}

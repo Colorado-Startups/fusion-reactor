@@ -1,0 +1,15 @@
+# Conda-forge environment for Colorado-Startups/fusion-reactor.
+# OpenMC and Paramak require C++, OpenCASCADE, and HDF5 libraries packaged on conda-forge.
+# Local usage: micromamba env create -f 03_hardware/environment.yml
+name: fusion-reactor
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy>=1.26
+  - openmc>=0.15
+  - paramak>=0.8
+  - pytest>=8.0
+  - pip
+  - pip:
+      - build123d==0.14.0
