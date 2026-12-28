@@ -25,7 +25,7 @@ flowchart LR
 | [#10](https://github.com/Colorado-Startups/fusion-reactor/issues/10) | Cloud `conda-forge` CI smoke test for `OpenMC` + `Paramak` FLiBe TBR benchmark | `tooling`, `simulation`, `good first issue`, `P2` |
 | [#11](https://github.com/Colorado-Startups/fusion-reactor/issues/11) | Re-verify 2027 status of CSU ATLAS completion and PRPA/Xcimer Rawhide evaluation MOU | `fact-correction`, `good first issue`, `P2` |
 | [#12](https://github.com/Colorado-Startups/fusion-reactor/issues/12) | Automated WCAG 2.2 AA and zero-console-error check in `pages.yml` | `viewer`, `accessibility`, `tooling`, `P2` |
-| [#14](https://github.com/Colorado-Startups/fusion-reactor/issues/14) | Replace `Fusion Canyon` references with `Plasma Prairie` in docs, viewer, and wiki | `bug`, `viewer`, `good first issue`, `P1` |
+| [#14](https://github.com/Colorado-Startups/fusion-reactor/issues/14) | Replace legacy corridor name references with `Plasma Prairie` in docs, viewer, and wiki | `bug`, `viewer`, `good first issue`, `P1` |
 | [#15](https://github.com/Colorado-Startups/fusion-reactor/issues/15) | Eliminate minor outer laser beamline tip overlap on `utility_plant` at `14%` explode | `bug`, `viewer`, `good first issue`, `P2` |
 | [#16](https://github.com/Colorado-Startups/fusion-reactor/issues/16) | Add matching underside alignment dowel sockets on `modular_block_50mw` | `bug`, `mechanical-cad`, `good first issue`, `P2` |
 
@@ -33,7 +33,7 @@ flowchart LR
 
 - [#5 Announcements](https://github.com/Colorado-Startups/fusion-reactor/discussions/5): Welcome to Fusion Reactor (Plasma Prairie's Open-Source Clean Energy Blueprint)
 - [#6 Ideas](https://github.com/Colorado-Startups/fusion-reactor/discussions/6): Laser-First Multi-Pathway Architecture & 3 Modular Designs
-- [#7 Q&A](https://github.com/Colorado-Startups/fusion-reactor/discussions/7): Global Research Watch (`2026-12-27`, Plasma Prairie & World Labs)
+- [#7 Q&A](https://github.com/Colorado-Startups/fusion-reactor/discussions/7): Global Research Watch: Colorado ATLAS/Xcimer/Rawhide & World Labs (`2026-12-27`)
 - [#8 Show and tell](https://github.com/Colorado-Startups/fusion-reactor/discussions/8): 3D Vision, CAD, OpenMC Neutronics & Open Lab Builds
 
 ## Done ledger
@@ -45,4 +45,4 @@ flowchart LR
 | `2026-12-27` | Hardware & 3D Starters (`PR #3`, `d1ef137`) | Shipped `environment.yml` (`conda-forge`), `Paramak`, `build123d` (mm-scaled), `OpenMC` (RAFM `wo%`), Blender starters, `provenance.json`, `.gitignore`, and `cloud-test.json` wiring |
 | `2026-12-27` | 3D Explorer & Wiki (`PR #4`, `2f17164`) | Shipped vendored MIT Three.js `0.170.0` explorer (`https://colorado-startups.github.io/fusion-reactor/`, browser-verified HTTP 200 & 0 console errors) and 7 visual pages in `wiki/` |
 | `2026-12-27` | Board #66, Discussions, Issues & Cross-Link (`PR #13`, `f380a58`) | Published public Project Board #66 (initially 12 cards), Discussions `#5`-`#8`, bounded Issues `#9`-`#12`, and merged `plasma-prairie#60` (`456ffb8`) |
-| `2026-12-27` | Plasma Prairie Rename Plan & Closeout | Added 2 rename/hook cards to Board #66 (14 total), aligned Discussions `#5`/`#7` and homepage, opened bounded Issues `#14`-`#16`, loaded Board #8 (`+5` cards, `#63`-`#66` Discussions, `#67`-`#69` Issues), and pruned merged session branches |
+| `2026-12-27` | Plasma Prairie Rename Plan & Closeout | Updated Board #66 to 14 unique cards (removed duplicate DraftIssue `359352992`), aligned Discussions `#5`/`#7` and homepage, opened Issues `#14`-`#16` (closed duplicate `#17`), loaded Board #8 (`#63`-`#66` Discussions, `#62`/`#67`-`#69` Issues; closed duplicate `#61`), published Wiki via `wiki.yml` (`52205943396`), and pruned merged session branches |
