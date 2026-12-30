@@ -58,7 +58,7 @@ flowchart LR
 1. Zero em dashes and zero spaced en dashes.
 2. Attribute every figure to a verified dated source, or label it a goal, arithmetic derivation, or horizon target.
 3. Keep Clock 1 (operating today, 2026), Clock 2 (piloting or standing up, 2026 to 2028), and Clock 3 (5 to 20 year horizon, 2031 to 2046) strictly apart.
-4. Keep `"Named for the canyon, built on the plain."` and state clearly that no laser fusion machine puts electricity on a grid today.
+4. Honor Plasma Prairie naming (Brand Decision 152) and state clearly that no laser fusion machine puts electricity on a grid today.
 5. Keep `#001970` as the darkest ink floor in `viewer/`, Blender scripts, and rendered diagrams.
 
 ## Licensing

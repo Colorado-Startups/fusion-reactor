@@ -2,7 +2,7 @@
 
 Curated, dated tracker of real breakthroughs informing our open-source Fusion Reactor architecture (compiled and checked `2026-12-27`). Flag stale entries with a [Fact Correction Issue](https://github.com/Colorado-Startups/fusion-reactor/issues/new?template=2-fact-correction.yml).
 
-## Fusion Canyon and Colorado
+## Plasma Prairie and Colorado
 
 | Institution / Company | Verified Focus (checked `2026-12-27`) | Clock | How It Feeds Fusion Reactor | Primary Source |
 | --- | --- | --- | --- | --- |

@@ -6,7 +6,7 @@
       "tool": "Blender 4.x Python (procedural)",
       "license": "CC0-1.0 OR 0BSD",
       "ai_generated": false,
-      "source_notes": "Original procedural geometry script for Open Lab / Micro, Modular Block, and Utility Plant using the #001970 navy floor and Fusion Canyon Alpenglow palette."
+      "source_notes": "Original procedural geometry script for Open Lab / Micro, Modular Block, and Utility Plant using the #001970 navy floor and Plasma Prairie Alpenglow palette."
     },
     {
       "asset": "03_hardware/reactor_core/fusion_core_paramak.py",
