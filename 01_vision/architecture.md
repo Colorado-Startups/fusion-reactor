@@ -2,7 +2,7 @@
 
 **A laser-first, multi-pathway modular fusion architecture sharing one open dry-cooled balance-of-plant across three designs: Open Lab / Micro, Modular Block, and Utility Plant.**
 
-Named for the canyon, built on the plain. No laser fusion machine or commercial fusion plant puts electricity on a grid today. Numbers labeled as goals below are **Clock 3 horizon design targets (`2031` to `2046`)** unless attributed to a dated source in [`research_atlas.md`](research_atlas.md).
+Named for the Front Range shortgrass prairie and plasma/fusion energy (Brand Decision 152). No laser fusion machine or commercial fusion plant puts electricity on a grid today. Numbers labeled as goals below are **Clock 3 horizon design targets (`2031` to `2046`)** unless attributed to a dated source in [`research_atlas.md`](research_atlas.md).
 
 ```mermaid
 %%{init: {"theme":"base","themeVariables":{"primaryColor":"#FEF0E9","primaryTextColor":"#001970","primaryBorderColor":"#001970","lineColor":"#001970","textColor":"#001970"}}}%%
@@ -27,7 +27,7 @@ flowchart TB
 
 | Pathway | Role | Representative Anchors (`2026`) | Shared BOP Interface |
 | --- | --- | --- | --- |
-| **Pathway A: Laser IFE** | Flagship reference core (honoring Fusion Canyon's laser corridor) | CSU ALEPH/ATLAS, Marvel Fusion, Xcimer Phoenix/Athena, Focused Energy, HYLIFE-II, SOMBRERO, LIFE | Flowing FLiBe liquid wall / solid breeder chamber feeding $\text{sCO}_2$ heat exchangers |
+| **Pathway A: Laser IFE** | Flagship reference core (honoring Plasma Prairie's laser corridor) | CSU ALEPH/ATLAS, Marvel Fusion, Xcimer Phoenix/Athena, Focused Energy, HYLIFE-II, SOMBRERO, LIFE | Flowing FLiBe liquid wall / solid breeder chamber feeding $\text{sCO}_2$ heat exchangers |
 | **Pathway B: Compact HTS Magnetic** | Plug-in open reference module (tokamak & stellarator) | MIT MANTA, CFS SPARC/ARC, W7-X, Proxima Stellaris, Type One Infinity One/Two, UKAEA STEP, CERN HTS/$\text{MgB}_2$, PPPL MUSE | Demountable REBCO / $\text{MgB}_2$ toroidal sector cassettes inside `>= 0.8 m` D-T inboard shield |
 | **Pathway C: Pulsed FRC & Z-Pinch** | Plug-in open reference module (linear & direct recovery) | Helion Polaris/Orion, TAE ("Norm"), Zap Energy, Realta WHAM/CoSMo, Avalanche Orbitron, PPPL Direct Fusion Drive | Linear chamber array feeding liquid-metal thermal loop or Clock 3 Direct Energy Conversion |
 

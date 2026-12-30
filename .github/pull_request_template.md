@@ -8,7 +8,7 @@
 - [ ] Zero em dashes and zero spaced en dashes in changed prose.
 - [ ] Every figure names a verified dated source or is labeled a goal, arithmetic derivation, or horizon target.
 - [ ] Three Clocks kept strictly distinct (Clock 1 operating today, Clock 2 piloting or standing up, Clock 3 5 to 20 year horizon).
-- [ ] Fusion Canyon place rule honored ("Named for the canyon, built on the plain.") and no grid-power claim today.
+- [ ] Plasma Prairie place and honesty guardrails honored (Brand Decision 152) and no grid-power claim today.
 - [ ] `#001970` navy floor and Alpenglow palette preserved in `viewer/`, Blender scripts, and Mermaid blocks (no pure black, no `#131A33`).
 - [ ] New 3D or CAD assets recorded in `05_3d_vision/provenance.json` with AI-generation disclosure if applicable.
 - [ ] Commits signed off (`git commit -s`, DCO).

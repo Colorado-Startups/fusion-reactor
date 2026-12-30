@@ -2,7 +2,7 @@
 """Headless Blender scene generator for Fusion Reactor designs.
 
 Builds procedural anodized-navy (#001970, sRGB converted to linear RGB) reactor
-bays with Fusion Canyon Alpenglow (#FF9B5A, #D26600), Plasma Gold (#F2B233), and
+bays with Plasma Prairie Alpenglow (#FF9B5A, #D26600), Plasma Gold (#F2B233), and
 Laser Violet (#7B5CFF) core elements for all three designs:
   - open_lab_micro
   - modular_block_50mw

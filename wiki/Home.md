@@ -2,7 +2,7 @@
 
 **Open-source, community-built clean fusion reactor blueprints across Open Lab / Micro, Modular Block, and Utility Plant designs.**
 
-Named for the canyon, built on the plain. No laser fusion machine or commercial fusion plant puts electricity on a grid today.
+Named for the Front Range shortgrass prairie and plasma/fusion energy (Brand Decision 152). No laser fusion machine or commercial fusion plant puts electricity on a grid today.
 
 ```mermaid
 %%{init: {"theme":"base","themeVariables":{"primaryColor":"#FEF0E9","primaryTextColor":"#001970","primaryBorderColor":"#001970","lineColor":"#001970","textColor":"#001970"}}}%%

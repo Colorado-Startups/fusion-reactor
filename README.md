@@ -1,10 +1,10 @@
-<img src="https://raw.githubusercontent.com/Colorado-Startups/brand/v5.13.0/dist/crests/fusion-canyon-512.png" alt="Fusion Canyon crest" width="76">
+<img src="https://raw.githubusercontent.com/Colorado-Startups/brand/v6.1.0/dist/crests/plasma-prairie-512.png" alt="Plasma Prairie crest" width="76">
 
 # Fusion Reactor
 
-**An open-source community project from Fusion Canyon designing a clean, near-zero-water, inherently safe, modular fusion reactor across three designs: Open Lab / Micro, Modular Block, and Utility Plant.**
+**An open-source community project from Plasma Prairie designing a clean, near-zero-water, inherently safe, modular fusion reactor across three designs: Open Lab / Micro, Modular Block, and Utility Plant.**
 
-Named for the canyon, built on the plain. No laser fusion machine or commercial fusion plant puts electricity on a grid today. This repository invites plasma physicists, laser engineers, neutronics modelers, mechanical CAD designers, 3D artists, and curious peers worldwide to design and iteratively build open-source fusion hardware together under `CC0 1.0`.
+Named for the Front Range shortgrass prairie and plasma/fusion energy (Brand Decision 152). No laser fusion machine or commercial fusion plant puts electricity on a grid today. This repository invites plasma physicists, laser engineers, neutronics modelers, mechanical CAD designers, 3D artists, and curious peers worldwide to design and iteratively build open-source fusion hardware together under `CC0 1.0`.
 
 ```mermaid
 %%{init: {"theme":"base","themeVariables":{"primaryColor":"#FEF0E9","primaryTextColor":"#001970","primaryBorderColor":"#001970","lineColor":"#001970","textColor":"#001970"}}}%%
@@ -34,7 +34,7 @@ We keep what operates today strictly separate from what is piloting now and what
 | **GitHub Discussions** | [Discussions](https://github.com/Colorado-Startups/fusion-reactor/discussions) | Welcome (`#5`), Architecture (`#6`), Research Watch (`#7`), 3D/CAD Showcase (`#8`) |
 | **GitHub Issues** | [Issues](https://github.com/Colorado-Startups/fusion-reactor/issues) | Bounded bugs, fact corrections, and quick fixes (`#9` to `#12`) |
 | **Wiki** | [Wiki](https://github.com/Colorado-Startups/fusion-reactor/wiki) | Visual onboarding, research atlas, and architecture guide (`wiki/`) |
-| **Corridor Anchor** | [fusioncanyon.co](https://fusioncanyon.co) | Northern Colorado's laser fusion corridor |
+| **Corridor Anchor** | [plasma-prairie.coloradostartups.org](https://plasma-prairie.coloradostartups.org) | Northern Colorado's laser fusion corridor |
 
 ## Repository map
 
@@ -50,8 +50,8 @@ We keep what operates today strictly separate from what is piloting now and what
 
 ## Community & corridor anchor
 
-- **Corridor Anchor:** [fusioncanyon.co](https://fusioncanyon.co) (`Colorado-Startups/fusion-canyon`, Fort Collins, Loveland, Windsor, and Greeley).
-- **Sister Project:** [Colorado-Startups/photon-computer](https://github.com/Colorado-Startups/photon-computer) (Photon Mountain, about 50 miles south on I-25).
+- **Corridor Anchor:** [plasma-prairie.coloradostartups.org](https://plasma-prairie.coloradostartups.org) (`Colorado-Startups/plasma-prairie`, Fort Collins, Loveland, Windsor, and Greeley).
+- **Sister Project:** [Colorado-Startups/photonic-computer](https://github.com/Colorado-Startups/photonic-computer) (Photonic Computer, Photon Mountain, about 50 miles south on I-25; Brand Decision 152).
 - **Contribute:** Read [`CONTRIBUTING.md`](CONTRIBUTING.md), enable hooks with `git config core.hooksPath .githooks`, and sign commits with `git commit -s`.
 - **Security:** Report suspected leaks or vulnerabilities privately via [`SECURITY.md`](SECURITY.md).
 

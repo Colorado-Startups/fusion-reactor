@@ -1,6 +1,6 @@
 # Three-Clock Roadmap
 
-Credibility is Fusion Canyon's strongest asset. We never blur what runs today with what is piloting now or what belongs on the 5 to 20 year horizon. **No laser fusion machine or commercial fusion plant puts electricity on any grid today.**
+Credibility is Plasma Prairie's strongest asset. We never blur what runs today with what is piloting now or what belongs on the 5 to 20 year horizon. **No laser fusion machine or commercial fusion plant puts electricity on any grid today.**
 
 ```mermaid
 %%{init: {"theme":"base","themeVariables":{"primaryColor":"#FEF0E9","primaryTextColor":"#001970","primaryBorderColor":"#001970","lineColor":"#001970","textColor":"#001970"}}}%%
@@ -22,4 +22,4 @@ flowchart LR
 - **Status verbs stay exact.** ATLAS uses `"substantial completion"`, never `"operating"`. PRPA + Xcimer Rawhide uses `"evaluation MOU"`, never `"under construction"` or `"contracted PPA"`. NRC `10 CFR Part 30` uses `"proposed rulemaking"` until finalized.
 - **Company numbers stay attributed.** Funding, headcount, repetition-rate targets, and commercial dates from company releases are marked company-reported or target goals.
 - **Arithmetic stays labeled.** Shot counts (`86,400` shots/day at `1 Hz`; `864,000` shots/day at `10 Hz`) and pulse comparisons say arithmetic derivation.
-- **Named for the canyon, built on the plain.** Northern Colorado fusion facilities and future plants sit on the plain; Cache la Poudre Canyon supplies the name and water basin context.
+- **Built on the Front Range shortgrass prairie.** Plasma Prairie is named for the shortgrass prairie and plasma/fusion energy (Brand Decision 152); northern Colorado fusion facilities and future plants sit on the plain.

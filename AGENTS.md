@@ -15,14 +15,14 @@ Canonical guide for AI coding agents and automated contributors working in `Colo
 1. **No em dashes, ever.** Replace with commas, semicolons, periods, or parentheses. Spaced en dashes are blocked too.
 2. **Never invent a figure, institution, status, or quote.** Cite a dated primary source or label the number a goal, arithmetic derivation, or horizon target.
 3. **Keep the three clocks apart.** Clock 1 (operating today, `2026`), Clock 2 (piloting or standing up, `2026` to `2028`), and Clock 3 (`5` to `20` year horizon, `2031` to `2046`) never blur.
-4. **Fusion Canyon place and honesty guardrails.**
-   - Write `"Named for the canyon, built on the plain."` Never place the region or plants inside a canyon.
+4. **Plasma Prairie place and honesty guardrails (Brand `v6.1.0`, Decisions 152 and 153).**
+   - Plasma Prairie is named for the Front Range shortgrass prairie and plasma/fusion energy (the former canyon disclaimer was retired in Brand Decision 152).
    - State clearly on every top-level surface that **no laser fusion machine puts electricity on a grid today**.
    - Write `NLR (formerly NREL)` on first reference.
    - Keep CSU + Marvel Fusion **ATLAS** at `$160M` (May/Nov 2026 releases) with `"substantial completion"` wording, never `"operating"`.
    - Describe **PRPA + Xcimer Dec 2026** Rawhide `400 MW` as an `"evaluation MOU"`, not a construction or PPA commitment.
    - Never write banned unattributed superlatives (`"leads"`, `"first"`, `"world class"`, `"world's first"`).
-5. **Navy ink floor and Alpenglow palette.** `#001970` is the darkest ink anywhere in `viewer/`, `05_3d_vision/blender/`, and Mermaid diagrams. Never use `#000`, `#000000`, `#000f`, `rgb(0,0,0)`, `black`, or `#131A33`. Use Fusion Canyon Alpenglow (`#FEF0E9` mist, `#FF9B5A` glow, `#D26600` mark, `#9A4901` WCAG AA ink) plus Gold (`#F2B233` / `#8A6212`) and Violet (`#7B5CFF` / `#5636D6`).
+5. **Navy ink floor and Alpenglow palette.** `#001970` is the darkest ink anywhere in `viewer/`, `05_3d_vision/blender/`, and Mermaid diagrams. Never use `#000`, `#000000`, `#000f`, `rgb(0,0,0)`, `black`, or `#131A33`. Use Plasma Prairie Alpenglow (`#FEF0E9` mist, `#FF9B5A` glow, `#D26600` mark, `#9A4901` WCAG AA ink) plus Gold (`#F2B233` / `#8A6212`) and Violet (`#7B5CFF` / `#5636D6`).
 6. **Required footer lines.** Every public landing surface (`README.md`, `viewer/index.html`, `wiki/Home.md`) ends with `"a Colorado Startups project"` followed by `"A joint effort with Colorado Compute"`. Never call them a coalition or merge their marks.
 7. **Cloud-first compute and `$0` spend.** Keep heavy `build123d`, `Paramak`, `OpenMC`, and Blender Cycles jobs off local laptops; use `.github/cloud-test.json` and `03_hardware/environment.yml` (`conda-forge` for `OpenMC`/`Paramak`). Defer paid Meshy credits per `Brand` ToS 2.6. Spend `$0` across all lanes.
 
