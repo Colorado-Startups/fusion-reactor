@@ -23,7 +23,7 @@ if [ "${1:-}" = "--self-test" ]; then
     local repo="$tmp/case$n"
     mkdir -p "$repo/.githooks" "$repo/.claude/hooks" "$repo/04_tools"
     if ! { cp "$src/.githooks/pre-commit" "$repo/.githooks/" &&
-           cp "$src/.claude/hooks/fc-check-voice.sh" "$repo/.claude/hooks/" &&
+           cp "$src/.claude/hooks/fr-check-voice.sh" "$repo/.claude/hooks/" &&
            cp "$src/04_tools/voice_lint.py" "$src/04_tools/voice_exempt.txt" \
               "$repo/04_tools/" &&
            chmod +x "$repo/.githooks/pre-commit"; } 2>/dev/null; then
@@ -96,7 +96,7 @@ if [ "${1:-}" = "--self-test" ]; then
 fi
 
 REPO_ROOT="$(git rev-parse --show-toplevel)"
-VOICE_HOOK="$REPO_ROOT/.claude/hooks/fc-check-voice.sh"
+VOICE_HOOK="$REPO_ROOT/.claude/hooks/fr-check-voice.sh"
 
 staged="$(git diff --cached --name-only --diff-filter=ACM)"
 [ -z "$staged" ] && exit 0
@@ -165,9 +165,9 @@ if [ -r "$VOICE_HOOK" ]; then
           echo "lint warns on it, but the rule does not soften."
         } >&2
       fi
-      if grep -q '^fc-check-voice: ' <<<"$voice_out"; then
+      if grep -q '^fr-check-voice: ' <<<"$voice_out"; then
         warned=1
-        printf '%s\n' "$voice_out" | grep '^fc-check-voice: ' >&2
+        printf '%s\n' "$voice_out" | grep '^fr-check-voice: ' >&2
       fi
     fi
   fi
@@ -176,7 +176,7 @@ else
 fi
 
 if grep -qE "^\.claude/hooks/|^04_tools/voice_exempt\.txt" <<<"$staged"; then
-  for shell_gate in fc-check-voice.sh fc-guard-bypass.sh; do
+  for shell_gate in fr-check-voice.sh fr-guard-bypass.sh; do
     script="$REPO_ROOT/.claude/hooks/$shell_gate"
     [ -r "$script" ] || continue
     if ! out="$(bash "$script" --self-test 2>&1)"; then
@@ -193,7 +193,7 @@ if grep -qE "^\.claude/hooks/|^04_tools/voice_exempt\.txt" <<<"$staged"; then
   done
 fi
 
-if grep -qE '^\.githooks/|^\.claude/hooks/fc-check-voice\.sh$|^04_tools/voice_(lint\.py|exempt\.txt)$' <<<"$staged" \
+if grep -qE '^\.githooks/|^\.claude/hooks/fr-check-voice\.sh$|^04_tools/voice_(lint\.py|exempt\.txt)$' <<<"$staged" \
     && command -v python3 >/dev/null 2>&1; then
   if ! out="$(bash "$REPO_ROOT/.githooks/pre-commit" --self-test 2>&1)"; then
     blocked=1

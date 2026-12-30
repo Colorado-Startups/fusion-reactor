@@ -26,6 +26,6 @@ jobs:
         python3 03_hardware/mechanical_cad/reactor_form_factors.py --dry-run
         python3 03_hardware/simulation/openmc_neutronics_starter.py --dry-run
         python3 05_3d_vision/blender/generate_reactor_scenes.py --dry-run
-        bash .claude/hooks/fc-check-voice.sh --self-test
-        bash .claude/hooks/fc-guard-bypass.sh --self-test
+        bash .claude/hooks/fr-check-voice.sh --self-test
+        bash .claude/hooks/fr-guard-bypass.sh --self-test
         bash .githooks/pre-commit --self-test
