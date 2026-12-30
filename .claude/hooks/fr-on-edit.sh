@@ -22,7 +22,7 @@ print(ti.get("file_path") or ti.get("notebook_path") or "")
 [ -n "$path" ] || exit 0
 [ -r "$path" ] || exit 0
 
-script="$HOOK_DIR/fc-check-voice.sh"
+script="$HOOK_DIR/fr-check-voice.sh"
 if [ -r "$script" ]; then
   out="$(bash "$script" "$path" 2>&1)" || true
   out="$(printf '%s\n' "$out" \

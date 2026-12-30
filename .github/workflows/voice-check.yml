@@ -1,7 +1,7 @@
 name: voice-check
 
 # Deterministic voice gate on changed prose in pull requests.
-# Calls .claude/hooks/fc-check-voice.sh so local hooks and CI share one definition.
+# Calls .claude/hooks/fr-check-voice.sh so local hooks and CI share one definition.
 
 on:
   pull_request:
@@ -32,7 +32,7 @@ jobs:
           BASE_SHA: ${{ github.event.pull_request.base.sha }}
         run: |
           set -uo pipefail
-          HOOK=".claude/hooks/fc-check-voice.sh"
+          HOOK=".claude/hooks/fr-check-voice.sh"
           if [ ! -r "$HOOK" ]; then
             echo "::error::Voice hook missing at $HOOK; failing closed."
             exit 1

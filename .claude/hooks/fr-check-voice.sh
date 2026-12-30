@@ -2,13 +2,13 @@
 # Fusion Reactor voice gate, in one place.
 #
 # Call sites, as actually wired:
-#   1. .claude/settings.json PostToolUse (Write|Edit) via fc-on-edit.sh.
+#   1. .claude/settings.json PostToolUse (Write|Edit) via fr-on-edit.sh.
 #   2. .githooks/pre-commit, on staged files.
 #   3. .github/workflows/voice-check.yml, on files changed in a pull request.
 #
 # Usage:
-#   bash fc-check-voice.sh FILE [FILE ...]
-#   bash fc-check-voice.sh --self-test
+#   bash fr-check-voice.sh FILE [FILE ...]
+#   bash fr-check-voice.sh --self-test
 #
 # Exit codes:
 #   0  no FAIL finding: clean, warnings only, or the check could not run.
@@ -57,11 +57,11 @@ run_check() {
   fi
 
   if ! command -v python3 >/dev/null 2>&1; then
-    echo "fc-check-voice: python3 not found; skipping the voice check." >&2
+    echo "fr-check-voice: python3 not found; skipping the voice check." >&2
     return 0
   fi
   if [ ! -r "$LINT" ]; then
-    echo "fc-check-voice: $LINT not found or unreadable; skipping." >&2
+    echo "fr-check-voice: $LINT not found or unreadable; skipping." >&2
     return 0
   fi
 
@@ -83,7 +83,7 @@ run_check() {
   status=$?
 
   if [ "$status" -eq 2 ]; then
-    echo "fc-check-voice: voice_lint.py could not read a file; skipping." >&2
+    echo "fr-check-voice: voice_lint.py could not read a file; skipping." >&2
     echo "$output" >&2
     return 0
   fi
@@ -98,7 +98,7 @@ run_check() {
   if [ "$status" -eq 1 ] && grep -qE ':[0-9]+: FAIL \[' <<<"$output"; then
     return 1
   fi
-  echo "fc-check-voice: voice_lint.py exited $status without a FAIL finding;" \
+  echo "fr-check-voice: voice_lint.py exited $status without a FAIL finding;" \
        "could not verify, skipping." >&2
   return 0
 }
